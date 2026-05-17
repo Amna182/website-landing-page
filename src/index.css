@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+/* ============================================================================
+ * CUSTOM ADVANCED STYLES & ANIMATIONS
+ * ============================================================================
+ * Feel free to change the animation durations, backdrop filters, or keyframes
+ * below to match any brand design evolution.
+ */
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 15s linear infinite;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s ease-out forwards;
+}
+
+/* Beautiful custom subtle ambient glassmorphism */
+.custom-glass-card {
+  background-color: rgba(10, 14, 26, 0.85);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
